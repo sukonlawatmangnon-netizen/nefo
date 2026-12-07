@@ -1,0 +1,66 @@
+{
+ "gong": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:gong"
+   }
+  ],
+  "subtitle": "subtitles.forgotten_guardian.gong"
+ },
+ "boom": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:boom"
+   }
+  ],
+  "subtitle": "subtitles.forgotten_guardian.boom"
+ },
+ "drum": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:drum"
+   }
+  ],
+  "subtitle": "subtitles.forgotten_guardian.drum"
+ },
+ "whoosh": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:whoosh"
+   }
+  ],
+  "subtitle": "subtitles.forgotten_guardian.whoosh"
+ },
+ "chime": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:chime"
+   }
+  ],
+  "subtitle": "subtitles.forgotten_guardian.chime"
+ },
+ "roar": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:roar"
+   }
+  ],
+  "subtitle": "subtitles.forgotten_guardian.roar"
+ },
+ "theme_ancient": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:theme_ancient",
+    "stream": true
+   }
+  ]
+ },
+ "theme_true": {
+  "sounds": [
+   {
+    "name": "forgotten_guardian:theme_true",
+    "stream": true
+   }
+  ]
+ }
+}

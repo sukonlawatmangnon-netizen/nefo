@@ -34,7 +34,7 @@ public class ClientSetup {
     @SubscribeEvent public static void renderers(EntityRenderersEvent.RegisterRenderers e) {
         e.registerEntityRenderer(ModEntities.GREAT_SHEEP.get(), c -> new GuardianRenderer<>(c, "great_sheep", 1.0f, false));
         e.registerEntityRenderer(ModEntities.WOOL_SPIRIT.get(), c -> new GuardianRenderer<>(c, "wool_spirit", 1.0f, true));
-        e.registerEntityRenderer(ModEntities.FORGOTTEN_ONE.get(), c -> new GuardianRenderer<>(c, "forgotten_one", 0.9f, true));
+        e.registerEntityRenderer(ModEntities.FORGOTTEN_ONE.get(), c -> new GuardianRenderer<>(c, "forgotten_one", 0.9f, false));
         e.registerEntityRenderer(ModEntities.ANCIENT_GUARDIAN.get(), c -> new GuardianRenderer<>(c, "ancient_guardian", 2.2f, true));
         e.registerEntityRenderer(ModEntities.TRUE_GUARDIAN.get(), c -> new GuardianRenderer<>(c, "true_guardian", 2.2f, true));
     }
